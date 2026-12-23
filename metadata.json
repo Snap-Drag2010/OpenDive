@@ -1,0 +1,6 @@
+{
+  "name": "OpenDive",
+  "description": "Free open-source desktop AI chat and live voice studio with local model support (Ollama, LM Studio), Gemini TTS voice synthesis, and bring-your-own OpenAI or Claude providers for Windows and macOS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

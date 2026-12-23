@@ -1,0 +1,17 @@
+{
+  "name": "OpenDive",
+  "short_name": "OpenDive",
+  "description": "Free open-source AI chat and live voice studio with local models and connected cloud providers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
